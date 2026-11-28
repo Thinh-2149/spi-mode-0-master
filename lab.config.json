@@ -1,0 +1,10 @@
+{
+  "kind": "spi",
+  "title": "SPI Mode 0 Master",
+  "intro": "Step through chip select, rising-edge sampling, and falling-edge data changes during a full-duplex transfer.",
+  "scenarios": [
+    "Master 0x00 / Peripheral 0xFF",
+    "Master 0xA5 / Peripheral 0x5A",
+    "Master 0xFF / Peripheral 0x00"
+  ]
+}
