@@ -1,6 +1,6 @@
-# SPI Mode 0 Master in SystemVerilog
+# SPI Mode 0 Master
 
-[Open the interactive lab on GitHub Pages](https://thinh-2149.github.io/systemverilog-spi-mode-0-master/)
+[Open the interactive lab on GitHub Pages](https://thinh-2149.github.io/spi-mode-0-master/)
 
 Step through chip select, rising-edge sampling, and falling-edge data changes during a full-duplex transfer.
 
